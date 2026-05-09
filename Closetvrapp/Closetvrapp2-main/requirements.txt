@@ -1,0 +1,11 @@
+flask
+flask-sqlalchemy
+flask-cors
+psycopg2-binary
+python-dotenv
+
+# Este archivo define las dependencias necesarias para ejecutar la aplicación Flask, 
+
+#incluyendo Flask, SQLAlchemy para la gestión de la base de datos,
+#CORS para permitir solicitudes desde el frontend, psycopg2 para conectar con PostgreSQL 
+#y python-dotenv para cargar variables de entorno desde el archivo .env.
